@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple daily task list to organize your day.">
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-content">
+      <a class="brand" href="#" aria-label="My Daily Tasks home">
+        <span class="brand-mark" aria-hidden="true">✓</span>
+        <span>myday</span>
+      </a>
+      <p class="header-note">A little progress adds up.</p>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR PERSONAL TASK BOARD</p>
+      <h1 id="page-title">My Daily Tasks<span class="title-period">.</span></h1>
+      <p class="intro-copy">Make space for what matters today.</p>
+    </section>
+
+    <section class="task-card" aria-label="Daily task list">
+      <form class="task-form">
+        <div class="form-field title-field">
+          <label for="task-title">Task title</label>
+          <input id="task-title" name="title" type="text" placeholder="What needs to get done?" required>
+        </div>
+        <div class="form-field">
+          <label for="due-date">Due date</label>
+          <input id="due-date" name="due-date" type="date">
+        </div>
+        <div class="form-field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+        <button class="add-button" type="button"><span aria-hidden="true">+</span> Add task</button>
+      </form>
+
+      <div class="list-toolbar">
+        <div class="filter-group" role="group" aria-label="Filter tasks">
+          <button class="filter-button is-selected" type="button" aria-pressed="true">All <span class="filter-count">05</span></button>
+          <button class="filter-button" type="button" aria-pressed="false">Active</button>
+          <button class="filter-button" type="button" aria-pressed="false">Completed</button>
+        </div>
+        <p class="task-summary"><span class="summary-dot" aria-hidden="true"></span> 4 tasks left</p>
+      </div>
+
+      <ul class="task-list">
+        <li class="task-row">
+          <label class="task-check">
+            <input type="checkbox">
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="visually-hidden">Mark Review project proposal as complete</span>
+          </label>
+          <div class="task-details">
+            <span class="task-title">Review project proposal</span>
+            <span class="task-date"><span aria-hidden="true">◷</span> Today, 10:00 AM</span>
+          </div>
+          <span class="priority priority-high">High</span>
+          <div class="task-actions">
+            <button class="icon-button" type="button" aria-label="Edit Review project proposal">✎</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Review project proposal">×</button>
+          </div>
+        </li>
+        <li class="task-row">
+          <label class="task-check">
+            <input type="checkbox">
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="visually-hidden">Mark Send invoice to client as complete</span>
+          </label>
+          <div class="task-details">
+            <span class="task-title">Send invoice to client</span>
+            <span class="task-date"><span aria-hidden="true">◷</span> Today, 1:30 PM</span>
+          </div>
+          <span class="priority priority-medium">Medium</span>
+          <div class="task-actions">
+            <button class="icon-button" type="button" aria-label="Edit Send invoice to client">✎</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Send invoice to client">×</button>
+          </div>
+        </li>
+        <li class="task-row task-completed">
+          <label class="task-check">
+            <input type="checkbox" checked>
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="visually-hidden">Mark Morning team stand-up as incomplete</span>
+          </label>
+          <div class="task-details">
+            <span class="task-title">Morning team stand-up</span>
+            <span class="task-date"><span aria-hidden="true">◷</span> Today, 9:00 AM</span>
+          </div>
+          <span class="priority priority-low">Low</span>
+          <div class="task-actions">
+            <button class="icon-button" type="button" aria-label="Edit Morning team stand-up">✎</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Morning team stand-up">×</button>
+          </div>
+        </li>
+        <li class="task-row">
+          <label class="task-check">
+            <input type="checkbox">
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="visually-hidden">Mark Pick up groceries as complete</span>
+          </label>
+          <div class="task-details">
+            <span class="task-title">Pick up groceries</span>
+            <span class="task-date"><span aria-hidden="true">◷</span> Tomorrow</span>
+          </div>
+          <span class="priority priority-low">Low</span>
+          <div class="task-actions">
+            <button class="icon-button" type="button" aria-label="Edit Pick up groceries">✎</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Pick up groceries">×</button>
+          </div>
+        </li>
+        <li class="task-row">
+          <label class="task-check">
+            <input type="checkbox">
+            <span class="checkmark" aria-hidden="true"></span>
+            <span class="visually-hidden">Mark Plan next week's content as complete</span>
+          </label>
+          <div class="task-details">
+            <span class="task-title">Plan next week's content</span>
+            <span class="task-date"><span aria-hidden="true">◷</span> Fri, Dec 20</span>
+          </div>
+          <span class="priority priority-medium">Medium</span>
+          <div class="task-actions">
+            <button class="icon-button" type="button" aria-label="Edit Plan next week's content">✎</button>
+            <button class="icon-button delete-button" type="button" aria-label="Delete Plan next week's content">×</button>
+          </div>
+        </li>
+      </ul>
+
+      <footer class="card-footer">
+        <span>Showing <strong>5</strong> of <strong>5</strong> tasks</span>
+        <span>Made for a more focused day <span class="footer-sparkle" aria-hidden="true">✳</span></span>
+      </footer>
+    </section>
+    <p class="page-footer">One thing at a time. You've got this.</p>
+  </main>
+</body>
+</html>
